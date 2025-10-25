@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html>
+
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>Alles Gute zum Geburtstag!!</title>
+    <script type="text/javascript" src="logik.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <section id="gifs">
+        <div hidden id="tryhard_hamster" class="tenor-gif-embed" data-postid="14459048726828889418"
+            data-share-method="host" data-aspect-ratio="1" data-width="100%"><a
+                href="https://tenor.com/view/yessir-4t-4tomistalt-4tomist-4tmeme-gif-14459048726828889418">Yessir 4t
+                GIF</a>from <a href="https://tenor.com/search/yessir-gifs">Yessir GIFs</a></div>
+        <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <div hidden id="poor_hamster" class="tenor-gif-embed" data-postid="2284537794411905289" data-share-method="host"
+            data-aspect-ratio="1" data-width="100%"><a
+                href="https://tenor.com/view/hamster-gif-2284537794411905289">Hamster Sticker</a>from <a
+                href="https://tenor.com/search/hamster-stickers">Hamster Stickers</a></div>
+        <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <div hidden id="thumbsup" class="tenor-gif-embed" data-postid="9735321943109935980" data-share-method="host"
+            data-aspect-ratio="1.33871" data-width="100%"><a
+                href="https://tenor.com/view/%D0%BB%D0%B0%D0%B9%D0%BA-gif-9735321943109935980">лайк Sticker</a>from <a
+                href="https://tenor.com/search/%D0%BB%D0%B0%D0%B9%D0%BA-stickers">лайк Stickers</a></div>
+        <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </section>
+
+    <div id="main">
+            <h1>Liebe Jana,</h1>
+            <label for="frage1">ich wünsche dir </label>
+            <input id="frage1" value="a" onchange="check(1, 'alles Gute')"> zum Geburtstag,
+            <div hidden id="frage1_effect" class="tenor-gif-embed" data-postid="9735321943109935980"
+                data-share-method="host" data-aspect-ratio="1.33871" data-width="100%"><a
+                    href="https://tenor.com/view/%D0%BB%D0%B0%D0%B9%D0%BA-gif-9735321943109935980">лайк Sticker</a>from
+                <a href="https://tenor.com/search/%D0%BB%D0%B0%D0%B9%D0%BA-stickers">лайк Stickers</a></div>
+            <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+            <div hidden id="frage2_div">
+                <label for="frage2">ganz viel </label>
+                <input id="frage2" value="Er" onchange="check(2, 'Erfolg')">,
+                <div hidden id="frage2_effect" class="tenor-gif-embed" data-postid="13759391442761662032" data-share-method="host" data-aspect-ratio="1.0375" data-width="100%"><a href="https://tenor.com/view/bubu-dancing-dance-happy-dance-bubu-cat-gif-13759391442761662032">Bubu Dancing Dance GIF</a>from <a href="https://tenor.com/search/bubu+dancing-gifs">Bubu Dancing GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+            </div>
+
+            <div hidden id="frage3_div">
+                <label for="frage3">und </label>
+                <input id="frage3" value="Fr" onchange="check(3, 'Freude')">,
+                <div hidden id="frage3_effect" class="tenor-gif-embed" data-postid="13442878694421995922" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/happy-happy-happy-gif-13442878694421995922">Happy Happy Happy GIF</a>from <a href="https://tenor.com/search/happy+happy+happy-gifs">Happy Happy Happy GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+            </div>
+
+            <div hidden id="frage4_div">
+                <label for="frage4">Danke dass du immer so</label>
+                <input id="frage4" value="c und h..t" onchange="check(4, 'cool und hilfsbereit')">,
+                bist, bleib so!
+                <div hidden id="frage4_effect" class="tenor-gif-embed" data-postid="7666949294385418314" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/hugging-heart-snoopy-peanuts-embracing-heart-i-love-you-gif-7666949294385418314">Hugging Heart Snoopy Sticker</a>from <a href="https://tenor.com/search/hugging+heart-stickers">Hugging Heart Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+            </div>
+
+            <div hidden id="frage5_div">
+                <label for="frage5">Aber trotz dessen kannst dich gerne manchmal auch mal </label>
+                <input id="frage5" value="e" onchange="check(5, 'entspannen')">,
+                <div hidden id="frage5_effect" class="tenor-gif-embed" data-postid="3622359277895720568" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/kiss-bubu-gif-3622359277895720568">Kiss Bubu Sticker</a>from <a href="https://tenor.com/search/kiss+bubu-stickers">Kiss Bubu Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+            </div>
+
+            <div hidden id="frage6_div" style="margin-top: 100px;">
+                Aber was ist das? <br/>
+                <img src="media/loot.png"></img>
+                <button id="open_loot" onclick="{openLoot()}">Öffnen</button>
+                <div hidden id="more_screen">
+                    <img src="media/clear.webp"></img> 
+                    Was sagst du zu deinen Geschenk?
+                    <button id="more_weg" onclick="{pickClear('else')}">Super Produkt</button>
+                    oder
+                    <button id="more_behalten" onclick="{pickClear('weg')}">Weg damit</button>
+                    <div hidden id="more_screen_noo" class="tenor-gif-embed" data-postid="13597132752790194338" data-share-method="host" data-aspect-ratio="1.15814" data-width="100%"><a href="https://tenor.com/view/cat-no-nonono-noooo-cat-no-gif-13597132752790194338">Cat No GIF</a>from <a href="https://tenor.com/search/cat-gifs">Cat GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+                </div>
+                <div hidden id="gutschein">
+                    <img src="media/boulder.png"></img>
+                    <a href="https://www.boulderado.de/kurse/urbanapes-hh-gs/vouchers/urb1tilWnJuh.pdf">Das könnten wir sein</a>
+                    <p style="margin-top: 300px;">Wie ich dieses Geschenk programmieren muss obwohl nichts erwartet wird:</p>
+                    <div id="tryhard_hamster" class="tenor-gif-embed" data-postid="14459048726828889418"
+            data-share-method="host" data-aspect-ratio="1" data-width="100%"><a
+                href="https://tenor.com/view/yessir-4t-4tomistalt-4tomist-4tmeme-gif-14459048726828889418">Yessir 4t
+                GIF</a>from <a href="https://tenor.com/search/yessir-gifs">Yessir GIFs</a></div>
+                </div>
+            </div>
+    </div>
+
+</body>
+
+</html>
